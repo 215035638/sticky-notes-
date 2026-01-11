@@ -1,0 +1,81 @@
+/* notes/static/notes/styles.css */
+
+/* Global Styles */
+body {
+    font-family: "Arial", sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header Styles */
+header {
+    background-color: #333;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+/* Main Styles */
+main {
+    max-width: 800px; /* Restricts the width of the main content */
+    margin: 20px auto; /* Centers the main content on screen */
+    padding: 20px;
+    background: white;
+    border-radius: 5px; /* Benefits aesthetics with rounded corners */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Adds a subtle shadow */
+}
+
+/* List Styles */
+ul {
+    list-style-type: none; /* Removes default bullet points */
+    padding: 0; /* Removes default padding */
+}
+
+li {
+    margin-bottom: 20px; /* Adds space between list items */
+    padding: 10px;
+    border: 1px solid #ccc; /* Visual separation of notes */
+    border-radius: 4px;
+    transition: background-color 0.3s; /* Smooth transition for hover effect */
+}
+
+li:hover {
+    background-color: #f0f8ff; /* Light background on hover */
+}
+
+/* Link Styles */
+a {
+    text-decoration: none; /* Removes underline from links */
+    color: #007bff; /* Primary link color */
+}
+
+a:hover {
+    text-decoration: underline; /* Underline on hover for better visibility */
+}
+
+/* Button Styles */
+button {
+    background-color: #0056b3; /* Button background */
+    color: white;
+    border: none;
+    padding: 10px 15px; /* Padding inside button */
+    border-radius: 4px; /* Rounded corners for button */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s; /* Smooth transition */
+}
+
+button:hover {
+    background-color: #004494; /* Darker button on hover */
+}
+
+/* Footer Styles */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
